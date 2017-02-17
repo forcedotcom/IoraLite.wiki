@@ -1,4 +1,4 @@
-![iora logo](https://github.com/salesforce/loraLite/wiki/docs/images/main/iora-logo-final.png?raw=true)
+![iora logo](https://github.com/forcedotcom/IoraLite/wiki/docs/images/main/iora-logo-final.png?raw=true)
 ==============
  [[Home|Home]]  
  [[Contributing|Contributing]]
