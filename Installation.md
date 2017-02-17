@@ -1,0 +1,3 @@
+**`Iora Lite`**is a `Node.js`application that uses modern JS frameworks, namely, [Node.js](https://nodejs.org/en/) and [Angular.js](https://angularjs.org/). Its design is _"Lite"_ such that you can install it on a central server and share it among all your users. 
+
+If you would like to , you can also just install `Node.js`JavaScript runtime on your computer (it's really not as scary as it sounds). Alternatively, you can deploy **IoraLite** to Heroku to create a publicly accessible instance of Workbench; see the wiki section titled [[Deploying IoraLite to Heroku|Deploy-IoraLite-to_Heroku]] for details. For local installation, follow the instructions, in subsequent pages to install Node.js, Angular.js, and **IoraLite**.

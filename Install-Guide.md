@@ -1,0 +1,3 @@
+For your convenience, there is [a publicly available hosted instance of Iora Lite](http://ioralite.herokuapp.com/). If you prefer to maintain a private instance of **`Iora Lite`**, this section of wiki provides step-by-step instructions necessary to install and configure **`Iora Lite`** as an application, either on your machine or deployed to Heroku.
+
+[[<< Previous Page |Using Iora Lite in Practice]] | [[Next Page >>|Download]]
