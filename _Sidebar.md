@@ -1,4 +1,4 @@
-<img src="https://github.com/forcedotcom/IoraLite/wiki/docs/images/main/iora-logo-final.png" width="75px" height="75px"></img>
+<img src="https://github.com/forcedotcom/IoraLite/wiki/docs/images/main/iora-logo-final.png" width="100px" height="100px"></img>
 ==============
  [[Home|Home]]  
  [[Contributing|Contributing]]
