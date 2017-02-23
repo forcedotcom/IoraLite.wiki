@@ -6,8 +6,6 @@ Feel free to submit [issues and enhancement requests](https://github.com/forcedo
 
 ## Contributing
 
-** REVIEW AND REMOVE THIS LINE : Please refer to each project's style guidelines and guidelines for submitting patches and additions. In general **
-
 To contribute, please follow the "fork-and-pull" Git workflow.
 
 1. Fork the repo on GitHub
