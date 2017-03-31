@@ -2,7 +2,7 @@
 
 1. Open a web browser.
 2. Log into your Salesforce org as you normally do.
-3. In the same browser, open a new tab or window and load the [**`Iora Lite`**URL](https://ioralite.herokuapp.com/).
+3. In the same browser, open a new tab or window and load the [Iora Lite URL](https://ioralite.herokuapp.com/).
 4. Select **OAuth** to use your existing Salesforce org connection with **`Iora Lite`**.
 5. Select other options, as appropriate.
 6. Agree to the terms of service.
